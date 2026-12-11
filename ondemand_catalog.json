@@ -23125,5 +23125,2705 @@
                                              ]
                            }
                        ]
+    },
+    {
+        "Id":  "ondas-constantino-el-misterio-del-emperador-romano",
+        "Titulo":  "Constantino, el misterio del emperador romano",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  48,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Constantino%20el%20misterio%20del%20emperador%20romano_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Constantino%20el%20misterio%20del%20emperador%20romano_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Constantino%20el%20misterio%20del%20emperador%20romano.mp4",
+        "Destacado":  false,
+        "Orden":  1189,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-egipto-los-origenes",
+        "Titulo":  "Egipto: los orígenes",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Egipto%20Los%20Origenes_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Egipto%20Los%20Origenes_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Egipto%20Los%20Origenes.mp4",
+        "Destacado":  false,
+        "Orden":  1190,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-antiguo-egipto-el-mundo-de-cleopatra",
+        "Titulo":  "El antiguo Egipto: el mundo de Cleopatra",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  93,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20Antiguo%20Egipto%20El%20mundo%20de%20Cleopatra%20Alejandr%C3%ADa%20al%20descubierto_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20Antiguo%20Egipto%20El%20mundo%20de%20Cleopatra%20Alejandr%C3%ADa%20al%20descubierto_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20Antiguo%20Egipto%20El%20mundo%20de%20Cleopatra%20Alejandr%C3%ADa%20al%20descubierto.mp4",
+        "Destacado":  false,
+        "Orden":  1191,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-dia-a-dia-de-los-egipcios",
+        "Titulo":  "El día a día de los egipcios",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  46,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20dia%20a%20dia%20de%20los%20Egipcios_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20dia%20a%20dia%20de%20los%20Egipcios_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20dia%20a%20dia%20de%20los%20Egipcios.mp4",
+        "Destacado":  false,
+        "Orden":  1192,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-poderoso-imperio-azteca",
+        "Titulo":  "El poderoso Imperio azteca",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  48,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20Poderoso%20Imperio%20Azteca_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20Poderoso%20Imperio%20Azteca_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20Poderoso%20Imperio%20Azteca.mp4",
+        "Destacado":  false,
+        "Orden":  1193,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-gran-muralla-china",
+        "Titulo":  "La Gran Muralla china",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  100,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Gran%20Muralla%20china_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Gran%20Muralla%20china_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Gran%20Muralla%20china.mp4",
+        "Destacado":  false,
+        "Orden":  1194,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-peste-negra",
+        "Titulo":  "La Peste Negra",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  117,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La_Peste_Negra_(2%20partes)_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La_Peste_Negra_(2%20partes)_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La_Peste_Negra_(2%20partes).mp4",
+        "Destacado":  false,
+        "Orden":  1195,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-las-siete-maravillas-del-mundo-antiguo",
+        "Titulo":  "Las siete maravillas del mundo antiguo",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  95,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20Siete%20Maravillas%20Del%20Mundo%20Antiguo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20Siete%20Maravillas%20Del%20Mundo%20Antiguo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Las%20Siete%20Maravillas%20Del%20Mundo%20Antiguo.MP4",
+        "Destacado":  false,
+        "Orden":  1196,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-las-momias-mas-bellas-del-mundo",
+        "Titulo":  "Las momias más bellas del mundo",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  103,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las_Momias_Mas_Bellas_Del_mundo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las_Momias_Mas_Bellas_Del_mundo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Las_Momias_Mas_Bellas_Del_mundo.mp4",
+        "Destacado":  false,
+        "Orden":  1197,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-misterios-de-la-esfinge",
+        "Titulo":  "Los misterios de la esfinge",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  50,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20misterios%20de%20la%20esfinge_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20misterios%20de%20la%20esfinge_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Los%20misterios%20de%20la%20esfinge.mp4",
+        "Destacado":  false,
+        "Orden":  1198,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-secretos-de-la-gran-muralla-china",
+        "Titulo":  "Los secretos de la Gran Muralla china",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  47,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20secretos%20de%20la%20gran%20muralla%20china_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20secretos%20de%20la%20gran%20muralla%20china_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Los%20secretos%20de%20la%20gran%20muralla%20china.mp4",
+        "Destacado":  false,
+        "Orden":  1199,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-reyes-de-babilonia",
+        "Titulo":  "Los reyes de Babilonia",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  92,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los_Reyes_de_Babilonia_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los_Reyes_de_Babilonia_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Los_Reyes_de_Babilonia.mp4",
+        "Destacado":  false,
+        "Orden":  1200,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-machu-picchu-al-descubierto",
+        "Titulo":  "Machu Picchu al descubierto",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Machu%20Picchu%20al%20descubierto_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Machu%20Picchu%20al%20descubierto_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Machu%20Picchu%20al%20descubierto.mp4",
+        "Destacado":  false,
+        "Orden":  1201,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-mayas-mundos-secretos",
+        "Titulo":  "Los mayas: mundos secretos",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  48,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_3/LosMayas-MundosSecretos_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_3/LosMayas-MundosSecretos_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_3/LosMayas-MundosSecretos.mp4",
+        "Destacado":  false,
+        "Orden":  1202,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-verdad-sobre-stonehenge",
+        "Titulo":  "La verdad sobre Stonehenge",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  49,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio_4/LaVerdadSobreStonehenge.2008_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio_4/LaVerdadSobreStonehenge.2008_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio_4/LaVerdadSobreStonehenge.2008.mp4",
+        "Destacado":  false,
+        "Orden":  1203,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-nefertiti-al-descubierto",
+        "Titulo":  "Nefertiti al descubierto",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  94,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Nefertiti_al_Descubierto_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Nefertiti_al_Descubierto_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Nefertiti_al_Descubierto.mp4",
+        "Destacado":  false,
+        "Orden":  1204,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-pompeya-el-misterio-de-las-personas-congeladas-en-cenizas",
+        "Titulo":  "Pompeya, el misterio de las personas congeladas en cenizas",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  49,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Pompeya%2C%20el%20misterio%20de%20las%20personas%20congelads%20en%20cenizas_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Pompeya%2C%20el%20misterio%20de%20las%20personas%20congelads%20en%20cenizas_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Pompeya%2C%20el%20misterio%20de%20las%20personas%20congelads%20en%20cenizas.mp4",
+        "Destacado":  false,
+        "Orden":  1205,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-ramses-iii-el-misterio-de-la-momia-real",
+        "Titulo":  "Ramsés III: el misterio de la momia real",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Rams%C3%A9s%20III%20El%20misterio%20de%20la%20momia%20real_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Rams%C3%A9s%20III%20El%20misterio%20de%20la%20momia%20real_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Rams%C3%A9s%20III%20El%20misterio%20de%20la%20momia%20real.mp4",
+        "Destacado":  false,
+        "Orden":  1206,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-viaje-al-10-000-a-c",
+        "Titulo":  "Viaje al 10.000 a. C.",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  89,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Viaje_al_10000_A.C._History_Channel_completo_HD_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Viaje_al_10000_A.C._History_Channel_completo_HD_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Viaje_al_10000_A.C._History_Channel_completo_HD.mp4",
+        "Destacado":  false,
+        "Orden":  1207,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-misterios-del-pasado-en-busca-del-arca-de-la-alianza",
+        "Titulo":  "Misterios del pasado: en busca del Arca de la Alianza",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%201%20-%20En%20busca%20del%20Arca%20de%20la%20Alianza_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%201%20-%20En%20busca%20del%20Arca%20de%20la%20Alianza_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterios%20del%20pasado/N%C2%BA%201%20-%20En%20busca%20del%20Arca%20de%20la%20Alianza.mp4",
+        "Destacado":  false,
+        "Orden":  1208,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-misterios-del-pasado-la-busqueda-del-santo-grial",
+        "Titulo":  "Misterios del pasado: la búsqueda del Santo Grial",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  56,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%204%20-%20La%20B%C3%BAsqueda%20del%20Santo%20Grial_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%204%20-%20La%20B%C3%BAsqueda%20del%20Santo%20Grial_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterios%20del%20pasado/N%C2%BA%204%20-%20La%20B%C3%BAsqueda%20del%20Santo%20Grial.mp4",
+        "Destacado":  false,
+        "Orden":  1209,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-misterios-del-pasado-dracula-claves-del-vampiro-inmortal",
+        "Titulo":  "Misterios del pasado: Drácula, claves del vampiro inmortal",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  55,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%2012%20-%20Dr%C3%A1cula%20claves%20secretas%20del%20vampiro%20inmortal_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%2012%20-%20Dr%C3%A1cula%20claves%20secretas%20del%20vampiro%20inmortal_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterios%20del%20pasado/N%C2%BA%2012%20-%20Dr%C3%A1cula%20claves%20secretas%20del%20vampiro%20inmortal.mp4",
+        "Destacado":  false,
+        "Orden":  1210,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-misterios-del-pasado-la-sabana-santa",
+        "Titulo":  "Misterios del pasado: la Sábana Santa",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  45,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%2013%20-%20La%20S%C3%A1bana%20Santa%20un%20enigma%20que%20desaf%C3%ADa%20a%20la%20ciencia_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%2013%20-%20La%20S%C3%A1bana%20Santa%20un%20enigma%20que%20desaf%C3%ADa%20a%20la%20ciencia_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterios%20del%20pasado/N%C2%BA%2013%20-%20La%20S%C3%A1bana%20Santa%20un%20enigma%20que%20desaf%C3%ADa%20a%20la%20ciencia.mp4",
+        "Destacado":  false,
+        "Orden":  1211,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-misterios-del-pasado-los-manuscritos-del-mar-muerto",
+        "Titulo":  "Misterios del pasado: los manuscritos del Mar Muerto",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  46,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%207%20-%20Los%20Manuscritos%20del%20Mar%20Muerto%20el%20enigma%20de%20los%20eseni_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterios%20del%20pasado/N%C2%BA%207%20-%20Los%20Manuscritos%20del%20Mar%20Muerto%20el%20enigma%20de%20los%20eseni_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterios%20del%20pasado/N%C2%BA%207%20-%20Los%20Manuscritos%20del%20Mar%20Muerto%20el%20enigma%20de%20los%20eseni.mp4",
+        "Destacado":  false,
+        "Orden":  1212,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-imperio-romano-la-lujuria-y-la-cruel-conquista",
+        "Titulo":  "El Imperio Romano, la lujuria y la cruel conquista",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  93,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/EL%20Imperio%20Romano%2C%20La%20Lujuria%20y%20la%20Cruel%20Conquista.._000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/EL%20Imperio%20Romano%2C%20La%20Lujuria%20y%20la%20Cruel%20Conquista.._000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/EL%20Imperio%20Romano%2C%20La%20Lujuria%20y%20la%20Cruel%20Conquista...mp4",
+        "Destacado":  false,
+        "Orden":  1213,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-las-conquistas-de-alejandro-magno",
+        "Titulo":  "Las conquistas de Alejandro Magno",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  49,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20conquistas%20de%20Alejandro%20Magno_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20conquistas%20de%20Alejandro%20Magno_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Las%20conquistas%20de%20Alejandro%20Magno.mp4",
+        "Destacado":  false,
+        "Orden":  1214,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-grecia-la-odisea-la-aventura-de-ulises",
+        "Titulo":  "Grecia: la odisea, la aventura de Ulises",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Grecia%20La%20Odisea%20La%20Aventura%20Ulises_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Grecia%20La%20Odisea%20La%20Aventura%20Ulises_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Grecia%20La%20Odisea%20La%20Aventura%20Ulises.mp4",
+        "Destacado":  false,
+        "Orden":  1215,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-de-jesucristo-a-constantino-el-nacimiento-de-una-fe",
+        "Titulo":  "De Jesucristo a Constantino: el nacimiento de una fe",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/De%20Jesucristo%20a%20Constantino/1-%20El%20nacimiento%20de%20una%20fe_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/De%20Jesucristo%20a%20Constantino/1-%20El%20nacimiento%20de%20una%20fe_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/De%20Jesucristo%20a%20Constantino/1-%20El%20nacimiento%20de%20una%20fe.mp4",
+        "Destacado":  false,
+        "Orden":  1216,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-de-jesucristo-a-constantino-constantino",
+        "Titulo":  "De Jesucristo a Constantino: Constantino",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/De%20Jesucristo%20a%20Constantino/6-%20Constantino_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/De%20Jesucristo%20a%20Constantino/6-%20Constantino_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/De%20Jesucristo%20a%20Constantino/6-%20Constantino.mp4",
+        "Destacado":  false,
+        "Orden":  1217,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-quien-traiciono-a-jesus",
+        "Titulo":  "Quién traicionó a Jesús",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  88,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Qui%C3%A9n%20traicion%C3%B3%20a%20Jes%C3%BAs_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Qui%C3%A9n%20traicion%C3%B3%20a%20Jes%C3%BAs_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Qui%C3%A9n%20traicion%C3%B3%20a%20Jes%C3%BAs.mp4",
+        "Destacado":  false,
+        "Orden":  1218,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-crucifixion",
+        "Titulo":  "Crucifixión",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  86,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Crucifixi%C3%B3n%20_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Crucifixi%C3%B3n%20_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Crucifixi%C3%B3n%20.mp4",
+        "Destacado":  false,
+        "Orden":  1219,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-apocalipsis-stalin-y-el-comunismo-bolchevique",
+        "Titulo":  "Apocalipsis: Stalin y el comunismo bolchevique",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  92,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Apocalipsis%2C%20Stalin%20y%20el%20comunismo%20bolchevique_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Apocalipsis%2C%20Stalin%20y%20el%20comunismo%20bolchevique_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Apocalipsis%2C%20Stalin%20y%20el%20comunismo%20bolchevique.mp4",
+        "Destacado":  false,
+        "Orden":  1220,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-como-ocurrio-la-primera-guerra-mundial",
+        "Titulo":  "Cómo ocurrió la Primera Guerra Mundial",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  92,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/C%C3%B3mo%20Ocurrio%20la%20Primera%20Guerra%20Mundial_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/C%C3%B3mo%20Ocurrio%20la%20Primera%20Guerra%20Mundial_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/C%C3%B3mo%20Ocurrio%20la%20Primera%20Guerra%20Mundial.mp4",
+        "Destacado":  false,
+        "Orden":  1221,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-despues-de-hitler",
+        "Titulo":  "Después de Hitler",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  89,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Despu%C3%A9s%20de%20Hitler_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Despu%C3%A9s%20de%20Hitler_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Despu%C3%A9s%20de%20Hitler.MP4",
+        "Destacado":  false,
+        "Orden":  1222,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-dia-que-murieron",
+        "Titulo":  "El día que murieron",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  92,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20d%C3%ADa%20que%20murieron%20(Partes%201%20y%202_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20d%C3%ADa%20que%20murieron%20(Partes%201%20y%202_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20d%C3%ADa%20que%20murieron%20(Partes%201%20y%202.mp4",
+        "Destacado":  false,
+        "Orden":  1223,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-robo-del-cuerpo-de-abraham-lincoln",
+        "Titulo":  "El robo del cuerpo de Abraham Lincoln",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  91,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20robo%20del%20cuerpo%20de%20Abraham%20Lincoln_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20robo%20del%20cuerpo%20de%20Abraham%20Lincoln_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20robo%20del%20cuerpo%20de%20Abraham%20Lincoln.mp4",
+        "Destacado":  false,
+        "Orden":  1224,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-templo-de-la-muerte-de-los-nazis",
+        "Titulo":  "El templo de la muerte de los nazis",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20Templo%20de%20la%20Muerte%20de%20los%20Nazis_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20Templo%20de%20la%20Muerte%20de%20los%20Nazis_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20Templo%20de%20la%20Muerte%20de%20los%20Nazis.mp4",
+        "Destacado":  false,
+        "Orden":  1225,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-felix-kersten-el-medico-de-satan",
+        "Titulo":  "Félix Kersten, el médico de Satán",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/F%C3%A9lix%20Kersten%2C%20el%20m%C3%A9dico%20de%20Sat%C3%A1n_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/F%C3%A9lix%20Kersten%2C%20el%20m%C3%A9dico%20de%20Sat%C3%A1n_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/F%C3%A9lix%20Kersten%2C%20el%20m%C3%A9dico%20de%20Sat%C3%A1n.MP4",
+        "Destacado":  false,
+        "Orden":  1226,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-francotirador-a-prueba-de-balas",
+        "Titulo":  "Francotirador a prueba de balas",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  87,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Francotirador%20a%20prueba%20de%20balas_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Francotirador%20a%20prueba%20de%20balas_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Francotirador%20a%20prueba%20de%20balas.mp4",
+        "Destacado":  false,
+        "Orden":  1227,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-goering-el-bueno",
+        "Titulo":  "Goering, el bueno",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  88,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Goering%2C%20el%20bueno_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Goering%2C%20el%20bueno_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Goering%2C%20el%20bueno.mp4",
+        "Destacado":  false,
+        "Orden":  1228,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-guarderias-nazis",
+        "Titulo":  "Guarderías nazis",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Guarder%C3%ADas%20nazis_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Guarder%C3%ADas%20nazis_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Guarder%C3%ADas%20nazis.mp4",
+        "Destacado":  false,
+        "Orden":  1229,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-hiroshima-y-nagasaki-la-verdad-sobre-las-bombas-atomicas",
+        "Titulo":  "Hiroshima y Nagasaki: la verdad sobre las bombas atómicas",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  76,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Hiroshima%20y%20Nagasaki%20la%20Verdad%20sobre%20las%20Bombas%20Atomicas_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Hiroshima%20y%20Nagasaki%20la%20Verdad%20sobre%20las%20Bombas%20Atomicas_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Hiroshima%20y%20Nagasaki%20la%20Verdad%20sobre%20las%20Bombas%20Atomicas.mp4",
+        "Destacado":  false,
+        "Orden":  1230,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-hitler-el-adicto",
+        "Titulo":  "Hitler, el adicto",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Hitler%20El%20Adicto_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Hitler%20El%20Adicto_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Hitler%20El%20Adicto.mp4",
+        "Destacado":  false,
+        "Orden":  1231,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-batalla-de-verdun",
+        "Titulo":  "La batalla de Verdún",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  42,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Batalla%20de%20Verd%C3%BAn_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Batalla%20de%20Verd%C3%BAn_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Batalla%20de%20Verd%C3%BAn.mp4",
+        "Destacado":  false,
+        "Orden":  1232,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-bomba-atomica-70-anos",
+        "Titulo":  "La bomba atómica, 70 años",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  112,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20bomba%20at%C3%B3mica%2C%2070%20a%C3%B1os_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20bomba%20at%C3%B3mica%2C%2070%20a%C3%B1os_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20bomba%20at%C3%B3mica%2C%2070%20a%C3%B1os.mp4",
+        "Destacado":  false,
+        "Orden":  1233,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-guerra-del-pueblo-dentro-de-la-segunda-guerra-mundial",
+        "Titulo":  "La guerra del pueblo dentro de la Segunda Guerra Mundial",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  88,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Guerra%20Del%20Pueblo%20Dentro%20de%20la%20SEGUNDA%20GUERRA%20MUNDIAL_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Guerra%20Del%20Pueblo%20Dentro%20de%20la%20SEGUNDA%20GUERRA%20MUNDIAL_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Guerra%20Del%20Pueblo%20Dentro%20de%20la%20SEGUNDA%20GUERRA%20MUNDIAL.mp4",
+        "Destacado":  false,
+        "Orden":  1234,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-guerra-desconocida-rusia-vs-finlandia",
+        "Titulo":  "La guerra desconocida: Rusia vs Finlandia",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Guerra%20Desconocida%20de%20RUSIA%20vs%20Finlandia_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Guerra%20Desconocida%20de%20RUSIA%20vs%20Finlandia_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Guerra%20Desconocida%20de%20RUSIA%20vs%20Finlandia.mp4",
+        "Destacado":  false,
+        "Orden":  1235,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-segunda-guerra-mundial",
+        "Titulo":  "La Segunda Guerra Mundial",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  88,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Segunda%20Guerra%20Mundial_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Segunda%20Guerra%20Mundial_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Segunda%20Guerra%20Mundial.mp4",
+        "Destacado":  false,
+        "Orden":  1236,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-tregua-de-navidad-en-la-primera-guerra-mundial",
+        "Titulo":  "La tregua de Navidad en la Primera Guerra Mundial",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  45,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20tregua%20de%20Navidad%20en%20la%20Primera%20(Gran)%20Guerra%20Mundial%20-%20Milagro%201914%20_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20tregua%20de%20Navidad%20en%20la%20Primera%20(Gran)%20Guerra%20Mundial%20-%20Milagro%201914%20_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20tregua%20de%20Navidad%20en%20la%20Primera%20(Gran)%20Guerra%20Mundial%20-%20Milagro%201914%20.mp4",
+        "Destacado":  false,
+        "Orden":  1237,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-las-drogas-de-hitler",
+        "Titulo":  "Las drogas de Hitler",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20drogas%20de%20Hitler_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20drogas%20de%20Hitler_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Las%20drogas%20de%20Hitler.mp4",
+        "Destacado":  false,
+        "Orden":  1238,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-las-mujeres-de-hitler",
+        "Titulo":  "Las mujeres de Hitler",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  53,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20mujeres%20de%20Hitler_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20mujeres%20de%20Hitler_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Las%20mujeres%20de%20Hitler.mp4",
+        "Destacado":  false,
+        "Orden":  1239,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-secretos-de-las-olimpiadas-de-hitler",
+        "Titulo":  "Los secretos de las Olimpiadas de Hitler",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20secretos%20de%20las%20Olimpiadas%20de%20Hitler_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20secretos%20de%20las%20Olimpiadas%20de%20Hitler_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Los%20secretos%20de%20las%20Olimpiadas%20de%20Hitler.mp4",
+        "Destacado":  false,
+        "Orden":  1240,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-primera-guerra-mundial-un-siglo-de-la-gran-guerra",
+        "Titulo":  "Primera Guerra Mundial: un siglo de la Gran Guerra",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  100,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Primera%20Guerra%20Mundial%2C%20Un%20Siglo%20de%20la%20Gran%20Guerra%2C%20El%20Ruido%20y%20la%20Furia_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Primera%20Guerra%20Mundial%2C%20Un%20Siglo%20de%20la%20Gran%20Guerra%2C%20El%20Ruido%20y%20la%20Furia_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Primera%20Guerra%20Mundial%2C%20Un%20Siglo%20de%20la%20Gran%20Guerra%2C%20El%20Ruido%20y%20la%20Furia.mp4",
+        "Destacado":  false,
+        "Orden":  1241,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-stalin-el-imperio-del-mal",
+        "Titulo":  "Stalin: el imperio del mal",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  84,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Stalin_el_Imperio_del_Mal_1-2_-_Stalin_el_Tirano_Rojo_La_noche_tematica_HQ_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Stalin_el_Imperio_del_Mal_1-2_-_Stalin_el_Tirano_Rojo_La_noche_tematica_HQ_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Stalin_el_Imperio_del_Mal_1-2_-_Stalin_el_Tirano_Rojo_La_noche_tematica_HQ.mp4",
+        "Destacado":  false,
+        "Orden":  1242,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-bunker-de-hitler",
+        "Titulo":  "El búnker de Hitler",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_2/ElBunkerDeHitler_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_2/ElBunkerDeHitler_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_2/ElBunkerDeHitler.mp4",
+        "Destacado":  false,
+        "Orden":  1243,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-hiroshima-la-decision-final",
+        "Titulo":  "Hiroshima: la decisión final",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  73,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/HiroshimaLaDecisinFinal_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/HiroshimaLaDecisinFinal_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_3/HiroshimaLaDecisinFinal.mp4",
+        "Destacado":  false,
+        "Orden":  1244,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-hitler-el-expolio-de-europa",
+        "Titulo":  "Hitler: el expolio de Europa",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  90,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/HitlerElExpolioDeEuropaElArteRobadoPorLosNazis_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/HitlerElExpolioDeEuropaElArteRobadoPorLosNazis_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_3/HitlerElExpolioDeEuropaElArteRobadoPorLosNazis.mp4",
+        "Destacado":  false,
+        "Orden":  1245,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-bomba-atomica-de-hitler",
+        "Titulo":  "La bomba atómica de Hitler",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  45,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/LaBombaAtmicaDeHitler_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/LaBombaAtmicaDeHitler_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_3/LaBombaAtmicaDeHitler.mp4",
+        "Destacado":  false,
+        "Orden":  1246,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-cara-oculta-de-hiroshima",
+        "Titulo":  "La cara oculta de Hiroshima",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  86,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/LaCaraOcultaDeHiroshima_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/LaCaraOcultaDeHiroshima_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_3/LaCaraOcultaDeHiroshima.mp4",
+        "Destacado":  false,
+        "Orden":  1247,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-campos-de-concentracion-al-descubierto",
+        "Titulo":  "Los campos de concentración al descubierto",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  58,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_4/LosCamposDeConcentracionAlDescubierto_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_4/LosCamposDeConcentracionAlDescubierto_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_4/LosCamposDeConcentracionAlDescubierto.mp4",
+        "Destacado":  false,
+        "Orden":  1248,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-muertos-hablan-adolf-hitler",
+        "Titulo":  "Los muertos hablan: Adolf Hitler",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  49,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_4/LosMuertosHablan-AdolfHitler_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_4/LosMuertosHablan-AdolfHitler_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_4/LosMuertosHablan-AdolfHitler.mp4",
+        "Destacado":  false,
+        "Orden":  1249,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-viaje-al-interior-del-holocausto",
+        "Titulo":  "Viaje al interior del Holocausto",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  84,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Viaje%20al%20interior%20del%20Holocausto.%20Los%20campos%20de%20concentraci%C3%B3n%20nazis_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Viaje%20al%20interior%20del%20Holocausto.%20Los%20campos%20de%20concentraci%C3%B3n%20nazis_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Viaje%20al%20interior%20del%20Holocausto.%20Los%20campos%20de%20concentraci%C3%B3n%20nazis.mp4",
+        "Destacado":  false,
+        "Orden":  1250,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-al-qaeda-en-el-magreb",
+        "Titulo":  "Al Qaeda en el Magreb",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  70,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Al%20Qaeda%20en%20el%20Magreb_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Al%20Qaeda%20en%20el%20Magreb_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Al%20Qaeda%20en%20el%20Magreb.mp4",
+        "Destacado":  false,
+        "Orden":  1251,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-bush-y-obama-la-era-del-terror",
+        "Titulo":  "Bush y Obama: la era del terror",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  58,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Bush_y_Obama_La_Era_del_Terror_Documental_de_Oliver_Stone_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Bush_y_Obama_La_Era_del_Terror_Documental_de_Oliver_Stone_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Bush_y_Obama_La_Era_del_Terror_Documental_de_Oliver_Stone.mp4",
+        "Destacado":  false,
+        "Orden":  1252,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-arresto-de-osama-bin-laden",
+        "Titulo":  "El arresto de Osama bin Laden",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  87,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20Arresto%20de%20Osama%20Bin%20Ladem_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20Arresto%20de%20Osama%20Bin%20Ladem_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20Arresto%20de%20Osama%20Bin%20Ladem.mp4",
+        "Destacado":  false,
+        "Orden":  1253,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-espia-de-bin-laden",
+        "Titulo":  "El espía de bin Laden",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  94,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20esp%C3%ADa%20de%20Bin%20Laden_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20esp%C3%ADa%20de%20Bin%20Laden_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20esp%C3%ADa%20de%20Bin%20Laden.mp4",
+        "Destacado":  false,
+        "Orden":  1254,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-historia-no-contada-de-estados-unidos",
+        "Titulo":  "La historia no contada de Estados Unidos",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  58,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20historia%20no%20contada%20de%20Estados%20Unidos-Oliver%20Stone_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20historia%20no%20contada%20de%20Estados%20Unidos-Oliver%20Stone_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20historia%20no%20contada%20de%20Estados%20Unidos-Oliver%20Stone.mp4",
+        "Destacado":  false,
+        "Orden":  1255,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-historia-secreta-del-ku-klux-klan",
+        "Titulo":  "La historia secreta del Ku Klux Klan",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  99,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Historia%20Secreta%20del%20Ku%20Klux%20Klan%201%20y%202_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Historia%20Secreta%20del%20Ku%20Klux%20Klan%201%20y%202_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Historia%20Secreta%20del%20Ku%20Klux%20Klan%201%20y%202.mp4",
+        "Destacado":  false,
+        "Orden":  1256,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-guerra-fria-ee-uu-vs-urss",
+        "Titulo":  "La Guerra Fría: EE. UU. vs. URSS",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La_guerra_fr%C3%ADa_EEUU_vs_URSS_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La_guerra_fr%C3%ADa_EEUU_vs_URSS_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La_guerra_fr%C3%ADa_EEUU_vs_URSS.mp4",
+        "Destacado":  false,
+        "Orden":  1257,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-las-guerras-secretas-de-la-cia",
+        "Titulo":  "Las guerras secretas de la CIA",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  53,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20Guerras%20Secretas%20de%20la%20CIA%20(cap%C3%ADtulo%201%20de%203)%201947%20-%201977_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Las%20Guerras%20Secretas%20de%20la%20CIA%20(cap%C3%ADtulo%201%20de%203)%201947%20-%201977_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Las%20Guerras%20Secretas%20de%20la%20CIA%20(cap%C3%ADtulo%201%20de%203)%201947%20-%201977.mp4",
+        "Destacado":  false,
+        "Orden":  1258,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-talibanes",
+        "Titulo":  "Los talibanes",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  45,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/LOS%20TALIBANES_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/LOS%20TALIBANES_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/LOS%20TALIBANES.mp4",
+        "Destacado":  false,
+        "Orden":  1259,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-que-invadimos-ahora",
+        "Titulo":  "¿Qué invadimos ahora?",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  120,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Que%20Invadimos%20Ahora%20Documental%20Michael%20Moore_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Que%20Invadimos%20Ahora%20Documental%20Michael%20Moore_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Que%20Invadimos%20Ahora%20Documental%20Michael%20Moore.mp4",
+        "Destacado":  false,
+        "Orden":  1260,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-secuestrados-por-corea-del-norte",
+        "Titulo":  "Secuestrados por Corea del Norte",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  59,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Secuestrados%20por%20Corea%20del%20Norte_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Secuestrados%20por%20Corea%20del%20Norte_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Secuestrados%20por%20Corea%20del%20Norte.mp4",
+        "Destacado":  false,
+        "Orden":  1261,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-siria-infierno-en-la-tierra",
+        "Titulo":  "Siria, infierno en la tierra",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  99,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Siria%2C%20Infierno%20en%20la%20Tierra_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Siria%2C%20Infierno%20en%20la%20Tierra_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Siria%2C%20Infierno%20en%20la%20Tierra.mp4",
+        "Destacado":  false,
+        "Orden":  1262,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-sobrevivir-al-dia-d",
+        "Titulo":  "Sobrevivir al Día D",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  88,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Sobrevivir_al_Dia_D_-_Documental_Completo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Sobrevivir_al_Dia_D_-_Documental_Completo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Sobrevivir_al_Dia_D_-_Documental_Completo.mp4",
+        "Destacado":  false,
+        "Orden":  1263,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-bowling-for-columbine",
+        "Titulo":  "Bowling for Columbine",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  115,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_1/BowlingForColumbineEnEspaol_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_1/BowlingForColumbineEnEspaol_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_1/BowlingForColumbineEnEspaol.mp4",
+        "Destacado":  false,
+        "Orden":  1264,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-fidel-la-historia-no-contada",
+        "Titulo":  "Fidel: la historia no contada",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  92,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_2/FidelLaHistoriaNoContada_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_2/FidelLaHistoriaNoContada_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_2/FidelLaHistoriaNoContada.mp4",
+        "Destacado":  false,
+        "Orden":  1265,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-che-guevara-vida-de-un-rebelde",
+        "Titulo":  "Che Guevara: vida de un rebelde",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  90,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_4/CheGuevaraVidaDeUnRebeldedsrripspanish_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_4/CheGuevaraVidaDeUnRebeldedsrripspanish_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_4/CheGuevaraVidaDeUnRebeldedsrripspanish.mp4",
+        "Destacado":  false,
+        "Orden":  1266,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-mas-alla-del-codigo-da-vinci-el-secreto-de-los-templarios",
+        "Titulo":  "Más allá del Código Da Vinci: el secreto de los Templarios",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  101,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Mas%20alla%20del%20Codigo%20Da%20Vinci%2C%20El%20secreto%20de%20los%20Templarios_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Mas%20alla%20del%20Codigo%20Da%20Vinci%2C%20El%20secreto%20de%20los%20Templarios_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Mas%20alla%20del%20Codigo%20Da%20Vinci%2C%20El%20secreto%20de%20los%20Templarios.mp4",
+        "Destacado":  false,
+        "Orden":  1267,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-zeitgeist",
+        "Titulo":  "Zeitgeist",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  118,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio_4/ZeitgeistDobladoEspaolJaca101_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio_4/ZeitgeistDobladoEspaolJaca101_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio_4/ZeitgeistDobladoEspaolJaca101.mp4",
+        "Destacado":  false,
+        "Orden":  1268,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-gran-misterio-de-los-ovnis",
+        "Titulo":  "El gran misterio de los ovnis",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  45,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_2/ElGranMisterioDeLosOvni_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_2/ElGranMisterioDeLosOvni_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_2/ElGranMisterioDeLosOvni.mp4",
+        "Destacado":  false,
+        "Orden":  1269,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-evidencia-ovni",
+        "Titulo":  "Evidencia ovni",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_2/EvidenciaOvni_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_2/EvidenciaOvni_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_2/EvidenciaOvni.mp4",
+        "Destacado":  false,
+        "Orden":  1270,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-extraterrestres-encubiertos",
+        "Titulo":  "Extraterrestres encubiertos",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  45,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_2/ExtraterrestresEncubiertos_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_2/ExtraterrestresEncubiertos_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_2/ExtraterrestresEncubiertos.mp4",
+        "Destacado":  false,
+        "Orden":  1271,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-crimenes-los-20-asesinatos-mas-terribles-de-hollywood",
+        "Titulo":  "Crímenes: los 20 asesinatos más terribles de Hollywood",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  85,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Crimenes%20Los%2020%20asesinatos%20mas%20terribles%20de%20hollywood_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Crimenes%20Los%2020%20asesinatos%20mas%20terribles%20de%20hollywood_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Crimenes%20Los%2020%20asesinatos%20mas%20terribles%20de%20hollywood.mp4",
+        "Destacado":  false,
+        "Orden":  1272,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-asesinato-de-kennedy-24-horas-despues",
+        "Titulo":  "El asesinato de Kennedy, 24 horas después",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  90,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20asesinato%20de%20Kennedy%2C%2024%20horas%20despu%C3%A9s_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20asesinato%20de%20Kennedy%2C%2024%20horas%20despu%C3%A9s_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20asesinato%20de%20Kennedy%2C%2024%20horas%20despu%C3%A9s.mp4",
+        "Destacado":  false,
+        "Orden":  1273,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-historia-de-la-mafia-michael-franzese",
+        "Titulo":  "Historia de la mafia: Michael Franzese",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  85,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Historia%20de%20la%20Mafia%20-%20Michael%20Franzese%20alias%20Yuppi%20Don_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Historia%20de%20la%20Mafia%20-%20Michael%20Franzese%20alias%20Yuppi%20Don_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Historia%20de%20la%20Mafia%20-%20Michael%20Franzese%20alias%20Yuppi%20Don.mp4",
+        "Destacado":  false,
+        "Orden":  1274,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-mafia-india",
+        "Titulo":  "La mafia india",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  43,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Mafia%20India_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Mafia%20India_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Mafia%20India.mp4",
+        "Destacado":  false,
+        "Orden":  1275,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-mafia-irlandesa",
+        "Titulo":  "La mafia irlandesa",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  90,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Mafia%20Irlandesa_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Mafia%20Irlandesa_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Mafia%20Irlandesa.mp4",
+        "Destacado":  false,
+        "Orden":  1276,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-misteriosa-muerte-de-bruce-lee",
+        "Titulo":  "La misteriosa muerte de Bruce Lee",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  91,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Misteriosa%20Muerte%20de%20Bruce%20Lee_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Misteriosa%20Muerte%20de%20Bruce%20Lee_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Misteriosa%20Muerte%20de%20Bruce%20Lee.mp4",
+        "Destacado":  false,
+        "Orden":  1277,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-lo-que-jackie-kennedy-sabia",
+        "Titulo":  "Lo que Jackie Kennedy sabía",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  57,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Lo_que_Jackie_kennedy_sab_a_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Lo_que_Jackie_kennedy_sab_a_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Lo_que_Jackie_kennedy_sab_a.mp4",
+        "Destacado":  false,
+        "Orden":  1278,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-limpiadores",
+        "Titulo":  "Los limpiadores",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  86,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20limpiadores_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20limpiadores_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Los%20limpiadores.mp4",
+        "Destacado":  false,
+        "Orden":  1279,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-secretos-de-houdini",
+        "Titulo":  "Los secretos de Houdini",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  92,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20Secretos%20de%20Houdini_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20Secretos%20de%20Houdini_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Los%20Secretos%20de%20Houdini.mp4",
+        "Destacado":  false,
+        "Orden":  1280,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-charles-manson",
+        "Titulo":  "Charles Manson",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  90,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/CharlesMansonCanalHistoria_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/CharlesMansonCanalHistoria_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_1/CharlesMansonCanalHistoria.mp4",
+        "Destacado":  false,
+        "Orden":  1281,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-crimen-organizado-la-mafia-de-sicilia",
+        "Titulo":  "Crimen organizado: la mafia de Sicilia",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  43,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/CrimenOrganizado-LaMafiaDeSicilia_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/CrimenOrganizado-LaMafiaDeSicilia_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_1/CrimenOrganizado-LaMafiaDeSicilia.mp4",
+        "Destacado":  false,
+        "Orden":  1282,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-asesinato-perfecto",
+        "Titulo":  "El asesinato perfecto",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  49,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinatoPerfecto_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinatoPerfecto_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_1/ElAsesinatoPerfecto.mp4",
+        "Destacado":  false,
+        "Orden":  1283,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-asesino-de-la-carita-feliz",
+        "Titulo":  "El asesino de la carita feliz",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  42,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinoDeLaCaritaFeliz_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinoDeLaCaritaFeliz_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_1/ElAsesinoDeLaCaritaFeliz.mp4",
+        "Destacado":  false,
+        "Orden":  1284,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-asesino-del-zodiaco",
+        "Titulo":  "El asesino del Zodiaco",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinoDelZodiaco_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinoDelZodiaco_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_1/ElAsesinoDelZodiaco.mp4",
+        "Destacado":  false,
+        "Orden":  1285,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-asesino-john-dillinger",
+        "Titulo":  "El asesino John Dillinger",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinoJohnDillinger1_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinoJohnDillinger1_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_1/ElAsesinoJohnDillinger1.mp4",
+        "Destacado":  false,
+        "Orden":  1286,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-richard-ramirez-el-asesino-nocturno",
+        "Titulo":  "Richard Ramírez, el asesino nocturno",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  43,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinoNocturnoRichardRamirez_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/ElAsesinoNocturnoRichardRamirez_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_1/ElAsesinoNocturnoRichardRamirez.mp4",
+        "Destacado":  false,
+        "Orden":  1287,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-misterio-de-las-lineas-de-nazca",
+        "Titulo":  "El misterio de las líneas de Nazca",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  50,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/DescifradoElMisterioDeLasLneasDeNazca_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_1/DescifradoElMisterioDeLasLneasDeNazca_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_1/DescifradoElMisterioDeLasLneasDeNazca.mp4",
+        "Destacado":  false,
+        "Orden":  1288,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-josef-fritzl",
+        "Titulo":  "Josef Fritzl",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  48,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_3/JosefFritzl-elMonstruoDeAmstetten_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Misterio/Misterio_3/JosefFritzl-elMonstruoDeAmstetten_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Misterio/Misterio_3/JosefFritzl-elMonstruoDeAmstetten.mp4",
+        "Destacado":  false,
+        "Orden":  1289,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-colonia-dignidad",
+        "Titulo":  "Colonia Dignidad",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  43,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Religi%C3%B3n%201/Colonia%20Dignidad%20La%20Secta%20de%20los%20Torturadores_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Religi%C3%B3n%201/Colonia%20Dignidad%20La%20Secta%20de%20los%20Torturadores_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Religi%C3%B3n%201/Colonia%20Dignidad%20La%20Secta%20de%20los%20Torturadores.mp4",
+        "Destacado":  false,
+        "Orden":  1290,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-estamos-solos-en-el-universo",
+        "Titulo":  "¿Estamos solos en el universo?",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Estamos%20solos%20en%20el%20Universo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Estamos%20solos%20en%20el%20Universo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Estamos%20solos%20en%20el%20Universo.mp4",
+        "Destacado":  false,
+        "Orden":  1291,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-evolucion-del-genero-homo",
+        "Titulo":  "Evolución del género homo",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  99,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Evoluci%C3%B3n%20del%20g%C3%A9nero%20homo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Evoluci%C3%B3n%20del%20g%C3%A9nero%20homo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Evoluci%C3%B3n%20del%20g%C3%A9nero%20homo.mp4",
+        "Destacado":  false,
+        "Orden":  1292,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-inteligencia-artificial-ibm",
+        "Titulo":  "Inteligencia artificial: IBM",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  89,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Inteligencia%20Artificial%20-%20IBM_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Inteligencia%20Artificial%20-%20IBM_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Inteligencia%20Artificial%20-%20IBM.mp4",
+        "Destacado":  false,
+        "Orden":  1293,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-formacion-de-la-tierra",
+        "Titulo":  "La formación de la Tierra",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  94,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20formaci%C3%B3n%20de%20la%20Tierra_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20formaci%C3%B3n%20de%20la%20Tierra_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20formaci%C3%B3n%20de%20la%20Tierra.mp4",
+        "Destacado":  false,
+        "Orden":  1294,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-tierra-pierde-el-norte",
+        "Titulo":  "La Tierra pierde el norte",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  55,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Tierra%20pierde%20el%20Norte_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Tierra%20pierde%20el%20Norte_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Tierra%20pierde%20el%20Norte.mp4",
+        "Destacado":  false,
+        "Orden":  1295,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-tierra-sin-habitantes",
+        "Titulo":  "La Tierra sin habitantes",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  87,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Tierra%20sin%20habitantes_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20Tierra%20sin%20habitantes_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20Tierra%20sin%20habitantes.mp4",
+        "Destacado":  false,
+        "Orden":  1296,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-vida-dentro-de-50-anos",
+        "Titulo":  "La vida dentro de 50 años",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20vida%20dentro%20de%2050%20a%C3%B1os_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20vida%20dentro%20de%2050%20a%C3%B1os_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20vida%20dentro%20de%2050%20a%C3%B1os.mp4",
+        "Destacado":  false,
+        "Orden":  1297,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-virus-mas-peligrosos-del-planeta",
+        "Titulo":  "Los virus más peligrosos del planeta",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  49,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20Virus%20m%C3%A1s%20peligrosos%20del%20planeta_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20Virus%20m%C3%A1s%20peligrosos%20del%20planeta_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Los%20Virus%20m%C3%A1s%20peligrosos%20del%20planeta.mp4",
+        "Destacado":  false,
+        "Orden":  1298,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-los-volcanes-mas-destructivos-de-la-tierra",
+        "Titulo":  "Los volcanes más destructivos de la Tierra",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  53,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20volcanes%20m%C3%A1s%20destructivos%20de%20la%20Tierra_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Los%20volcanes%20m%C3%A1s%20destructivos%20de%20la%20Tierra_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Los%20volcanes%20m%C3%A1s%20destructivos%20de%20la%20Tierra.mp4",
+        "Destacado":  false,
+        "Orden":  1299,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-megaestructuras-el-megabarco",
+        "Titulo":  "Megaestructuras: el megabarco",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  108,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Megaestructuras%20El%20Megabarco_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Megaestructuras%20El%20Megabarco_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Megaestructuras%20El%20Megabarco.mp4",
+        "Destacado":  false,
+        "Orden":  1300,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-nanotecnologia-un-viaje-alucinante",
+        "Titulo":  "Nanotecnología: un viaje alucinante",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  50,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Nanotecnologia%20Un%20viaje%20alucinante_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Nanotecnologia%20Un%20viaje%20alucinante_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Nanotecnologia%20Un%20viaje%20alucinante.mp4",
+        "Destacado":  false,
+        "Orden":  1301,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-planeta-futuro",
+        "Titulo":  "Planeta futuro",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  88,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20futuro_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20futuro_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Planeta%20futuro.mp4",
+        "Destacado":  false,
+        "Orden":  1302,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-planeta-milagroso-la-tierra-planeta-violento",
+        "Titulo":  "Planeta milagroso: la Tierra, planeta violento",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/1%20Planeta%20Milagroso%20-%20La%20Tierra%20Planeta%20Violento_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/1%20Planeta%20Milagroso%20-%20La%20Tierra%20Planeta%20Violento_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Planeta%20milagroso/1%20Planeta%20Milagroso%20-%20La%20Tierra%20Planeta%20Violento.mp4",
+        "Destacado":  false,
+        "Orden":  1303,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-planeta-milagroso-la-tierra-bola-de-nieve",
+        "Titulo":  "Planeta milagroso: la Tierra, bola de nieve",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/2%20Planeta%20Milagroso%20-%20La%20Tierra%20la%20bola%20de%20nieve_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/2%20Planeta%20Milagroso%20-%20La%20Tierra%20la%20bola%20de%20nieve_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Planeta%20milagroso/2%20Planeta%20Milagroso%20-%20La%20Tierra%20la%20bola%20de%20nieve.mp4",
+        "Destacado":  false,
+        "Orden":  1304,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-planeta-milagroso-nuevas-fronteras",
+        "Titulo":  "Planeta milagroso: nuevas fronteras",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/3%20Planeta%20Milagroso%20Nuevas%20fronteras_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/3%20Planeta%20Milagroso%20Nuevas%20fronteras_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Planeta%20milagroso/3%20Planeta%20Milagroso%20Nuevas%20fronteras.mp4",
+        "Destacado":  false,
+        "Orden":  1305,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-planeta-milagroso-extincion-y-renacimiento",
+        "Titulo":  "Planeta milagroso: extinción y renacimiento",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/4%20Planeta%20Milagroso%20-%20Extinci%C3%B3n%20Y%20Renacimiento_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/4%20Planeta%20Milagroso%20-%20Extinci%C3%B3n%20Y%20Renacimiento_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Planeta%20milagroso/4%20Planeta%20Milagroso%20-%20Extinci%C3%B3n%20Y%20Renacimiento.mp4",
+        "Destacado":  false,
+        "Orden":  1306,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-planeta-milagroso-la-ruptura",
+        "Titulo":  "Planeta milagroso: la ruptura",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/5%20Planeta%20Milagroso%20-%20La%20Ruptura_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/5%20Planeta%20Milagroso%20-%20La%20Ruptura_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Planeta%20milagroso/5%20Planeta%20Milagroso%20-%20La%20Ruptura.mp4",
+        "Destacado":  false,
+        "Orden":  1307,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-planeta-milagroso-la-tierra-del-hombre",
+        "Titulo":  "Planeta milagroso: la Tierra del hombre",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/6%20Planeta%20Milagroso%20-%20La%20Tierra%20Del%20Hombre_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Planeta%20milagroso/6%20Planeta%20Milagroso%20-%20La%20Tierra%20Del%20Hombre_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Planeta%20milagroso/6%20Planeta%20Milagroso%20-%20La%20Tierra%20Del%20Hombre.mp4",
+        "Destacado":  false,
+        "Orden":  1308,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-planetas-extrasolares-hay-vida",
+        "Titulo":  "Planetas extrasolares: ¿hay vida?",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/PLANETAS%20EXTRASOLARES%20%C2%BFHay%20vida%20en%20los%20planetas_%20Documental%20en%20espa%C3%B1ol_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/PLANETAS%20EXTRASOLARES%20%C2%BFHay%20vida%20en%20los%20planetas_%20Documental%20en%20espa%C3%B1ol_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/PLANETAS%20EXTRASOLARES%20%C2%BFHay%20vida%20en%20los%20planetas_%20Documental%20en%20espa%C3%B1ol.mp4",
+        "Destacado":  false,
+        "Orden":  1309,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-proyectos-de-la-nasa-los-viajeros-del-universo",
+        "Titulo":  "Proyectos de la NASA: los viajeros del universo",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  92,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Proyectos%20de%20la%20NASA%20-%20Los%20Viajeros%20del%20Universo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Proyectos%20de%20la%20NASA%20-%20Los%20Viajeros%20del%20Universo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Proyectos%20de%20la%20NASA%20-%20Los%20Viajeros%20del%20Universo.mp4",
+        "Destacado":  false,
+        "Orden":  1310,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-secretos-de-la-luna-de-la-tierra-a-la-luna",
+        "Titulo":  "Secretos de la Luna: de la Tierra a la Luna",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Secretos%20de%20la%20Luna/1%20Secretos%20de%20la%20Luna-%20De%20la%20Tierra%20a%20la%20Luna_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Secretos%20de%20la%20Luna/1%20Secretos%20de%20la%20Luna-%20De%20la%20Tierra%20a%20la%20Luna_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Secretos%20de%20la%20Luna/1%20Secretos%20de%20la%20Luna-%20De%20la%20Tierra%20a%20la%20Luna.mp4",
+        "Destacado":  false,
+        "Orden":  1311,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-secretos-de-la-luna-a-la-luz-de-la-luna",
+        "Titulo":  "Secretos de la Luna: a la luz de la Luna",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  51,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Secretos%20de%20la%20Luna/2%20Secretos%20de%20la%20Luna%20-%20A%20la%20luz%20de%20la%20Luna_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Secretos%20de%20la%20Luna/2%20Secretos%20de%20la%20Luna%20-%20A%20la%20luz%20de%20la%20Luna_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Secretos%20de%20la%20Luna/2%20Secretos%20de%20la%20Luna%20-%20A%20la%20luz%20de%20la%20Luna.mp4",
+        "Destacado":  false,
+        "Orden":  1312,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-terremotos",
+        "Titulo":  "Terremotos",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  50,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Terremotos_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Terremotos_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Terremotos.mp4",
+        "Destacado":  false,
+        "Orden":  1313,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-todo-sobre-el-cerebro",
+        "Titulo":  "Todo sobre el cerebro",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  89,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Todo%20sobre%20el%20cerebro_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Todo%20sobre%20el%20cerebro_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Todo%20sobre%20el%20cerebro.mp4",
+        "Destacado":  false,
+        "Orden":  1314,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-travesia-cosmica-40-anos-de-las-misiones-voyager",
+        "Titulo":  "Travesía cósmica: 40 años de las misiones Voyager",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  91,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Traves%C3%ADa%20C%C3%B3smica%20-%2040%20a%C3%B1os%20de%20la%20Misi%C3%B3n%20de%20los%20Voyager%C2%B4s_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Traves%C3%ADa%20C%C3%B3smica%20-%2040%20a%C3%B1os%20de%20la%20Misi%C3%B3n%20de%20los%20Voyager%C2%B4s_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Traves%C3%ADa%20C%C3%B3smica%20-%2040%20a%C3%B1os%20de%20la%20Misi%C3%B3n%20de%20los%20Voyager%C2%B4s.mp4",
+        "Destacado":  false,
+        "Orden":  1315,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-ultimo-dia-de-los-dinosaurios",
+        "Titulo":  "El último día de los dinosaurios",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  47,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/%C3%9Altimo%20d%C3%ADa%20de%20los%20dinosaurios_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/%C3%9Altimo%20d%C3%ADa%20de%20los%20dinosaurios_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/%C3%9Altimo%20d%C3%ADa%20de%20los%20dinosaurios.mp4",
+        "Destacado":  false,
+        "Orden":  1316,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-como-nacio-la-tierra",
+        "Titulo":  "Cómo nació la Tierra",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  94,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_2/Como_Nacio_la_Tierra__000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_2/Como_Nacio_la_Tierra__000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_2/Como_Nacio_la_Tierra_.mp4",
+        "Destacado":  false,
+        "Orden":  1317,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-universo-su-origen-y-futuro",
+        "Titulo":  "El universo: su origen y futuro",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  47,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_2/ElUniversoSuOrigenYFuturo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_2/ElUniversoSuOrigenYFuturo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_2/ElUniversoSuOrigenYFuturo.mp4",
+        "Destacado":  false,
+        "Orden":  1318,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-historia-de-la-fisica-cuantica",
+        "Titulo":  "Historia de la física cuántica",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  53,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/HistoriaDeLaFsicaCuntica_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/HistoriaDeLaFsicaCuntica_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_3/HistoriaDeLaFsicaCuntica.mp4",
+        "Destacado":  false,
+        "Orden":  1319,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-batalla-de-chernobil",
+        "Titulo":  "La batalla de Chernóbil",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  93,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/LaBatallaDeChernobil_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/LaBatallaDeChernobil_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_3/LaBatallaDeChernobil.mp4",
+        "Destacado":  false,
+        "Orden":  1320,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-odisea-de-la-especie-los-prehominidos",
+        "Titulo":  "La odisea de la especie: los prehomínidos",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  47,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/LaOdiseaDeLaEspecie__LosPre-homnidos_1_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_3/LaOdiseaDeLaEspecie__LosPre-homnidos_1_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_3/LaOdiseaDeLaEspecie__LosPre-homnidos_1.mp4",
+        "Destacado":  false,
+        "Orden":  1321,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-lo-que-queda-de-neandertal-en-nosotros",
+        "Titulo":  "Lo que queda de Neandertal en nosotros",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  53,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_4/LoQueQuedaDeNeandertalEnNosotros_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_4/LoQueQuedaDeNeandertalEnNosotros_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_4/LoQueQuedaDeNeandertalEnNosotros.mp4",
+        "Destacado":  false,
+        "Orden":  1322,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-historia-de-las-cosas",
+        "Titulo":  "La historia de las cosas",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  21,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_5/LaHistoriaDeLasCosas_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_5/LaHistoriaDeLasCosas_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_5/LaHistoriaDeLasCosas.mp4",
+        "Destacado":  false,
+        "Orden":  1323,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-mi-cerebro-musical",
+        "Titulo":  "Mi cerebro musical",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  47,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_5/MiCerebroMusical_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_5/MiCerebroMusical_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_5/MiCerebroMusical.mp4",
+        "Destacado":  false,
+        "Orden":  1324,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-tesla-energia-desbordada",
+        "Titulo":  "Tesla: energía desbordada",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  44,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados_6/TeslaNicolasEnergiaDesbordadaMaravillasModernas_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados_6/TeslaNicolasEnergiaDesbordadaMaravillasModernas_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados_6/TeslaNicolasEnergiaDesbordadaMaravillasModernas.mp4",
+        "Destacado":  false,
+        "Orden":  1325,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-tu-cerebro-inmortal",
+        "Titulo":  "Tu cerebro inmortal",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  59,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados_6/Tu-Cerebro-Inmortal_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados_6/Tu-Cerebro-Inmortal_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados_6/Tu-Cerebro-Inmortal.mp4",
+        "Destacado":  false,
+        "Orden":  1326,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-viaje-a-los-limites-del-universo",
+        "Titulo":  "Viaje a los límites del universo",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  93,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Viaje%20a%20los%20limites%20del%20universo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Viaje%20a%20los%20limites%20del%20universo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Viaje%20a%20los%20limites%20del%20universo.mp4",
+        "Destacado":  false,
+        "Orden":  1327,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-viaje-a-marte-2020",
+        "Titulo":  "Viaje a Marte 2020",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Viaje%20a%20Marte%202020%20%C2%BFLlegara%20el%20hombre%20a%20Marte_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Viaje%20a%20Marte%202020%20%C2%BFLlegara%20el%20hombre%20a%20Marte_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Viaje%20a%20Marte%202020%20%C2%BFLlegara%20el%20hombre%20a%20Marte.mp4",
+        "Destacado":  false,
+        "Orden":  1328,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-bancarrota",
+        "Titulo":  "Bancarrota",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  57,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Bancarrota_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Bancarrota_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Bancarrota.mp4",
+        "Destacado":  false,
+        "Orden":  1329,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-cuando-explotan-las-burbujas-financieras",
+        "Titulo":  "Cuando explotan las burbujas financieras",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  54,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Cuando%20explotan%20las%20burbujas%20financieras_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Cuando%20explotan%20las%20burbujas%20financieras_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Cuando%20explotan%20las%20burbujas%20financieras.mp4",
+        "Destacado":  false,
+        "Orden":  1330,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-el-arte-de-especular-1929-el-gran-crack",
+        "Titulo":  "El arte de especular: 1929, el gran crack",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  59,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20arte%20de%20especular%20-%201929%2C%20el%20gran%20Crack_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/El%20arte%20de%20especular%20-%201929%2C%20el%20gran%20Crack_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/El%20arte%20de%20especular%20-%201929%2C%20el%20gran%20Crack.mp4",
+        "Destacado":  false,
+        "Orden":  1331,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-doctrina-del-shock",
+        "Titulo":  "La doctrina del shock",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+16",
+        "Anio":  null,
+        "DuracionMinutos":  77,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20doctrina%20del%20shock_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20doctrina%20del%20shock_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20doctrina%20del%20shock.mp4",
+        "Destacado":  false,
+        "Orden":  1332,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-historia-secreta-del-oro",
+        "Titulo":  "La historia secreta del oro",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  50,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20historia%20secreta%20del%20oro_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20historia%20secreta%20del%20oro_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20historia%20secreta%20del%20oro.mp4",
+        "Destacado":  false,
+        "Orden":  1333,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-la-maquina-del-tiempo",
+        "Titulo":  "La máquina del tiempo",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  97,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20m%C3%A1quina%20del%20tiempo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/La%20m%C3%A1quina%20del%20tiempo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/La%20m%C3%A1quina%20del%20tiempo.mp4",
+        "Destacado":  false,
+        "Orden":  1334,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-mcdonald-s",
+        "Titulo":  "McDonald\u0027s",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  99,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Mc%20Donalds_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Mc%20Donalds_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Mc%20Donalds.mp4",
+        "Destacado":  false,
+        "Orden":  1335,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-ojo-con-tus-datos",
+        "Titulo":  "Ojo con tus datos",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  56,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Ojo%20con%20tus%20datos_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Ojo%20con%20tus%20datos_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ojo%20con%20tus%20datos.mp4",
+        "Destacado":  false,
+        "Orden":  1336,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-redes-sociales-quiero-ser-tu-amigo",
+        "Titulo":  "Redes sociales: quiero ser tu amigo",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  50,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Redes%20Sociales%2C%20quiero%20ser%20tu%20amigo_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Redes%20Sociales%2C%20quiero%20ser%20tu%20amigo_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Redes%20Sociales%2C%20quiero%20ser%20tu%20amigo.mp4",
+        "Destacado":  false,
+        "Orden":  1337,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "ondas-google-fabrica-de-ideas",
+        "Titulo":  "Google: fábrica de ideas",
+        "Descripcion":  "Documental. ",
+        "Categoria":  "Documentales",
+        "rated":  "+12",
+        "Anio":  null,
+        "DuracionMinutos":  52,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_5/Google.FabricaDeIdeasdvbripspanishpctestrenos.com_000001.jpg",
+        "Backdrop":  "https://archive.org/download/Ondas_Yaiza_videoteca/Ondas_Yaiza_videoteca.thumbs/Variados/Variados_5/Google.FabricaDeIdeasdvbripspanishpctestrenos.com_000001.jpg",
+        "StreamUrl":  "https://archive.org/download/Ondas_Yaiza_videoteca/Variados/Variados_5/Google.FabricaDeIdeasdvbripspanishpctestrenos.com.mp4",
+        "Destacado":  false,
+        "Orden":  1338,
+        "Temporadas":  [
+
+                       ]
     }
 ]
