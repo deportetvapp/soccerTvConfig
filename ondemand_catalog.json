@@ -31117,5 +31117,419 @@
         "Temporadas":  [
 
                        ]
+    },
+    {
+        "Id":  "okru-un-cabo-suelto",
+        "Titulo":  "Un cabo suelto",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  95,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=19263252204274&type=37&idx=1&scl=4&tkn=DUAgZ1YOqCFdKncgwk3UTwgEV2w&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=19263252204274&type=37&idx=1&scl=4&tkn=DUAgZ1YOqCFdKncgwk3UTwgEV2w&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16728026647282",
+        "Destacado":  false,
+        "Orden":  1633,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-la-muerte-no-tiene-dueno",
+        "Titulo":  "La muerte no tiene dueño",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  105,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=19262979705586&type=37&idx=3&scl=4&tkn=VrXl6kptrAjO96xEmiBOYe9ode0&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=19262979705586&type=37&idx=3&scl=4&tkn=VrXl6kptrAjO96xEmiBOYe9ode0&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16727888431858",
+        "Destacado":  false,
+        "Orden":  1634,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-el-dia-nuevo",
+        "Titulo":  "El día nuevo",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  2016,
+        "DuracionMinutos":  60,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=19201260718834&type=32&idx=3&scl=4&tkn=PnTm_sMY9rLserWXA2PY64oVnHg&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=19201260718834&type=32&idx=3&scl=4&tkn=PnTm_sMY9rLserWXA2PY64oVnHg&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16690065836786",
+        "Destacado":  false,
+        "Orden":  1635,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-heil-jupiter",
+        "Titulo":  "Heil Jupiter!",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  158,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=19530955622988&type=37&idx=3&scl=4&tkn=8iky-YlRxKO4txXrAS8uLFa-Ypw&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=19530955622988&type=37&idx=3&scl=4&tkn=8iky-YlRxKO4txXrAS8uLFa-Ypw&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16563286182642",
+        "Destacado":  false,
+        "Orden":  1636,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-la-noche-esta-marchandose-ya",
+        "Titulo":  "La noche está marchándose ya",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  105,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=18898761288434&type=37&idx=3&scl=4&tkn=m40IaelCWK9mFwuyPFwLr5gOTDc&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=18898761288434&type=37&idx=3&scl=4&tkn=m40IaelCWK9mFwuyPFwLr5gOTDc&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16501966834418",
+        "Destacado":  false,
+        "Orden":  1637,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-el-deshielo",
+        "Titulo":  "El deshielo",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  110,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=21054730537574&type=37&idx=3&scl=4&tkn=8xC6Lqktjof16fw6ZQrWI7KEIOA&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=21054730537574&type=37&idx=3&scl=4&tkn=8xC6Lqktjof16fw6ZQrWI7KEIOA&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16501966768882",
+        "Destacado":  false,
+        "Orden":  1638,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-barrio-triste",
+        "Titulo":  "Barrio triste",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  89,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=18671866481394&type=37&idx=0&scl=4&tkn=rpwjG_bn_1J0rgG3CewpfkUs5xI&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=18671866481394&type=37&idx=0&scl=4&tkn=rpwjG_bn_1J0rgG3CewpfkUs5xI&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16356220603122",
+        "Destacado":  false,
+        "Orden":  1639,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-el-principe-de-n-2",
+        "Titulo":  "El príncipe de N. 2",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  112,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=18570913188594&type=37&idx=2&scl=4&tkn=eGD-tIPTMD3rvFRH_A7kT3zfstM&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=18570913188594&type=37&idx=2&scl=4&tkn=eGD-tIPTMD3rvFRH_A7kT3zfstM&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16291862416114",
+        "Destacado":  false,
+        "Orden":  1640,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-el-principe-de-n-1",
+        "Titulo":  "El príncipe de N. 1",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  100,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=18570512501490&type=37&idx=1&scl=4&tkn=jxe0EUh40DRzNokLMv7D8hR75VU&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=18570512501490&type=37&idx=1&scl=4&tkn=jxe0EUh40DRzNokLMv7D8hR75VU&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/16291862350578",
+        "Destacado":  false,
+        "Orden":  1641,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-matadero",
+        "Titulo":  "Matadero",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  105,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17999935441650&type=38&idx=1&scl=4&tkn=YGfA4KCwOgrrJCIUpUN4-Gl1q6U&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17999935441650&type=38&idx=1&scl=4&tkn=YGfA4KCwOgrrJCIUpUN4-Gl1q6U&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15957788658418",
+        "Destacado":  false,
+        "Orden":  1642,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-objetos-rebeldes",
+        "Titulo":  "Objetos rebeldes",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  2020,
+        "DuracionMinutos":  70,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17999806860018&type=37&idx=3&scl=4&tkn=gLBRhHFhH6209JBAasvEmngv_68&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17999806860018&type=37&idx=3&scl=4&tkn=gLBRhHFhH6209JBAasvEmngv_68&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15957672856306",
+        "Destacado":  false,
+        "Orden":  1643,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-jose",
+        "Titulo":  "José",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  2018,
+        "DuracionMinutos":  86,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17887301012210&type=32&idx=1&scl=4&tkn=YGfI7d42JKPi2a_zLHl8GMb2zhI&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17887301012210&type=32&idx=1&scl=4&tkn=YGfI7d42JKPi2a_zLHl8GMb2zhI&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15892607470322",
+        "Destacado":  false,
+        "Orden":  1644,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-el-castillo",
+        "Titulo":  "El castillo",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  2023,
+        "DuracionMinutos":  78,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17887294982898&type=37&idx=2&scl=4&tkn=b4QOE7iTzE1svTch6h_uQgzpBmM&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17887294982898&type=37&idx=2&scl=4&tkn=b4QOE7iTzE1svTch6h_uQgzpBmM&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15892607404786",
+        "Destacado":  false,
+        "Orden":  1645,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-domingo-y-la-niebla",
+        "Titulo":  "Domingo y la niebla",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  2022,
+        "DuracionMinutos":  88,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17806082444018&type=37&idx=3&scl=4&tkn=vtugCtMmRD7OG3QM9tZVTkqqTHE&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17806082444018&type=37&idx=3&scl=4&tkn=vtugCtMmRD7OG3QM9tZVTkqqTHE&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15845804149490",
+        "Destacado":  false,
+        "Orden":  1646,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-lucia",
+        "Titulo":  "Lucía",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  80,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17805931449074&type=37&idx=2&scl=4&tkn=tI_3lLZ5JN8jLZP0VjR6xAn53ZA&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17805931449074&type=37&idx=2&scl=4&tkn=tI_3lLZ5JN8jLZP0VjR6xAn53ZA&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15845801003762",
+        "Destacado":  false,
+        "Orden":  1647,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-a-imagen-y-semejanza",
+        "Titulo":  "A imagen y semejanza",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  67,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17787809499890&type=37&idx=0&scl=4&tkn=3BR0r0dPMvudPAQb9QdLBRE2k7E&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17787809499890&type=37&idx=0&scl=4&tkn=3BR0r0dPMvudPAQb9QdLBRE2k7E&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15835440483058",
+        "Destacado":  false,
+        "Orden":  1648,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-mi-pais-imaginario",
+        "Titulo":  "Mi país imaginario",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  2022,
+        "DuracionMinutos":  83,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17733219846898&type=37&idx=3&scl=4&tkn=_lpl5WJIgh2k1fEV7xKwOAP7u3o&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17733219846898&type=37&idx=3&scl=4&tkn=_lpl5WJIgh2k1fEV7xKwOAP7u3o&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15804034386674",
+        "Destacado":  false,
+        "Orden":  1649,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-manas",
+        "Titulo":  "Manas",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  2024,
+        "DuracionMinutos":  107,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=13636245588722&type=37&idx=1&tkn=_Ov1j9Kq3gkC0XIfBcrdH02VNWs&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=13636245588722&type=37&idx=1&tkn=_Ov1j9Kq3gkC0XIfBcrdH02VNWs&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15757150653170",
+        "Destacado":  false,
+        "Orden":  1650,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-moscas",
+        "Titulo":  "Moscas",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  102,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17492266650354&type=37&idx=3&scl=4&tkn=CeaSe_ztuxxwx8-Cvkiob7jRhVo&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17492266650354&type=37&idx=3&scl=4&tkn=CeaSe_ztuxxwx8-Cvkiob7jRhVo&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15664399780594",
+        "Destacado":  false,
+        "Orden":  1651,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-historias-de-shipibos",
+        "Titulo":  "Historias de shipibos",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  117,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17457278683890&type=37&idx=2&scl=4&tkn=bNc5I_-oGuuW2k0xS9-ILDrvsFc&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17457278683890&type=37&idx=2&scl=4&tkn=bNc5I_-oGuuW2k0xS9-ILDrvsFc&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15645277162226",
+        "Destacado":  false,
+        "Orden":  1652,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-errante-la-conquista-del-hogar",
+        "Titulo":  "Errante: la conquista del hogar",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  2022,
+        "DuracionMinutos":  78,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17457234709234&type=37&idx=1&scl=4&tkn=p6tSuEKRd5q3QPtiWCyBRiXUQV8&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17457234709234&type=37&idx=1&scl=4&tkn=p6tSuEKRd5q3QPtiWCyBRiXUQV8&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15645273754354",
+        "Destacado":  false,
+        "Orden":  1653,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-minotauro",
+        "Titulo":  "Minotauro",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  53,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17457212689138&type=37&idx=3&scl=4&tkn=p7K1bz70FWXRzQlczRX32FzeF-U&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17457212689138&type=37&idx=3&scl=4&tkn=p7K1bz70FWXRzQlczRX32FzeF-U&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15645267069682",
+        "Destacado":  false,
+        "Orden":  1654,
+        "Temporadas":  [
+
+                       ]
+    },
+    {
+        "Id":  "okru-branco-sai-preto-fica",
+        "Titulo":  "Branco sai preto fica",
+        "Descripcion":  "",
+        "Categoria":  "Cine Latino",
+        "rated":  "",
+        "Anio":  null,
+        "DuracionMinutos":  95,
+        "Tipo":  "Pelicula",
+        "Poster":  "https://iv.okcdn.ru/videoPreview?id=17286908283634&type=37&idx=3&scl=4&tkn=O33UaSJknH1J18R88s_xrvDN9xI&fn=external_8",
+        "Backdrop":  "https://iv.okcdn.ru/videoPreview?id=17286908283634&type=37&idx=3&scl=4&tkn=O33UaSJknH1J18R88s_xrvDN9xI&fn=external_8",
+        "StreamUrl":  "https://ok.ru/videoembed/15546644892402",
+        "Destacado":  false,
+        "Orden":  1655,
+        "Temporadas":  [
+
+                       ]
     }
 ]
