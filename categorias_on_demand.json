@@ -1,19 +1,22 @@
 {
-  "categoriasValidas": [
-    "Acción",
-    "Drama",
-    "Thriller",
-    "Terror",
-    "Ciencia ficción",
-    "Crimen",
-    "Aventura",
-    "Comedia",
-    "Bélico",
-    "Suspenso",
-    "Anime",
-    "Infantil",
-    "Western",
-    "Clasicos"
-  ],
-  "valorSinClasificar": "Sin clasificar"
+    "categoriasValidas":  [
+                              "Premium",
+                              "Acción",
+                              "Drama",
+                              "Thriller",
+                              "Terror",
+                              "Ciencia ficción",
+                              "Crimen",
+                              "Aventura",
+                              "Comedia",
+                              "Bélico",
+                              "Suspenso",
+                              "Anime",
+                              "Infantil",
+                              "Western",
+                              "Clasicos",
+                              "Cine Latino",
+                              "Documentales"
+                          ],
+    "valorSinClasificar":  "Sin clasificar"
 }
