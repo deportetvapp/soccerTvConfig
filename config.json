@@ -2,7 +2,7 @@
   "minimumVersion": "1.0.5", 
   "web": "https://deportetvapp.github.io/download/",  
   "m3uUrl": "https://raw.githubusercontent.com/deportetvapp/soccerTvConfig/main/canales_pelis.m3u",
-  "premiumCategories": ["Cine"] ,
+  "premiumCategories": ["Cine","Premium"] ,
   "catalogoOnDemandUrl": "https://deportetvapp.github.io/soccerTvConfig/ondemand_catalog.json",
   "catalogoOnDemandIndiceUrl": "https://deportetvapp.github.io/soccerTvConfig/ondemand_index.json",
   "logoHtml": "<span>BEBORRO TV</span>",
